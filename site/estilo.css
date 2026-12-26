@@ -1,0 +1,63 @@
+:root{--bg:#14100c;--bg2:#1d1712;--tx:#f5ece0;--mut:#cdbfae;--ouro:#e8a93a;--ouro2:#f3c569;--lin:#3a2f24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--ouro2)}
+.pular{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px;z-index:100}
+.pular:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ouro2);outline-offset:3px}
+
+/* Abertura: 500vh de rolagem, palco fixo */
+.abertura{position:relative;height:500vh;height:500svh}
+.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.hero-video,.hero-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-poster[hidden]{display:none}
+.veu{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,7,4,.85),rgba(10,7,4,0) 55%)}
+.rolar{position:absolute;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px #000;transition:opacity .3s;animation:pulo 1.8s ease-in-out infinite}
+.rolar.some{opacity:0;pointer-events:none}
+@keyframes pulo{50%{transform:translate(-50%,8px)}}
+.final{position:absolute;inset:auto 0 0 0;padding:0 20px max(48px,env(safe-area-inset-bottom));text-align:center;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s;pointer-events:none}
+.final.on{opacity:1;transform:none;pointer-events:auto}
+h1{margin:0;font:700 clamp(44px,12vw,112px)/1 Georgia,"Times New Roman",serif;letter-spacing:.02em;text-shadow:0 2px 20px #000}
+.sub{margin:8px 0 28px;color:#fff;font-size:clamp(16px,3.5vw,22px);text-shadow:0 1px 8px #000}
+
+.botoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.botoes-esq{justify-content:flex-start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:999px;border:2px solid var(--ouro2);background:rgba(20,16,12,.65);color:var(--tx);font:600 18px/1.2 system-ui,sans-serif;text-decoration:none;cursor:pointer;backdrop-filter:blur(4px)}
+.btn:hover{background:rgba(232,169,58,.2)}
+.btn-principal{background:var(--ouro);color:#1a1209;border-color:var(--ouro)}
+.btn-principal:hover{background:var(--ouro2)}
+.btn[aria-disabled=true]{opacity:.6;cursor:not-allowed}
+@media(max-width:520px){.final .btn{width:100%}}
+
+/* Seções */
+.sec{padding:80px 20px}
+.sec-alt{background:var(--bg2)}
+.miolo{max-width:760px;margin:0 auto}
+.rotulo{margin:0;color:var(--ouro);text-transform:uppercase;letter-spacing:.18em;font-size:14px;font-weight:700}
+h2{margin:6px 0 20px;font:700 clamp(30px,6vw,48px)/1.1 Georgia,serif}
+h3{margin:0 0 6px;font:700 24px/1.2 Georgia,serif}
+.confirmar{margin-top:24px;padding:12px 16px;border-left:4px solid var(--ouro);background:rgba(232,169,58,.1);color:var(--mut);font-size:16px}
+.confirmar:empty{display:none}
+.cartoes{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.cartao{border:1px solid var(--lin);border-radius:16px;padding:24px;background:var(--bg)}
+.cartao p{color:var(--mut);margin:0 0 12px}
+.tag{font-size:14px;color:var(--ouro2);border:1px dashed var(--ouro);border-radius:999px;padding:3px 12px}
+
+.form{display:grid;gap:16px;margin-top:20px}
+label{display:grid;gap:6px;font-weight:600}
+input,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid #6b5a46;border-radius:10px;padding:14px;min-height:52px;width:100%}
+.form .btn{justify-self:start}
+
+.rodape{padding:48px 20px calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--lin);color:var(--mut)}
+.rodape-nome{color:var(--tx);font:700 22px Georgia,serif;margin:0}
+.redes{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;margin:16px 0}
+.redes a{display:inline-block;padding:10px 0}
+.copy{font-size:15px}
+
+/* Falha de vídeo / movimento reduzido: abertura vira tela única com poster */
+.estatico .abertura{height:100vh;height:100svh}
+.estatico .hero-video{display:none}
+.estatico .final{opacity:1;transform:none;pointer-events:auto}
+.estatico .rolar{display:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rolar{animation:none}.final{transition:none}}

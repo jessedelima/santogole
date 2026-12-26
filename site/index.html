@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santo Gole Cervejaria &amp; Culinária | Franco da Rocha, SP</title>
+<meta name="description" content="Santo Gole Cervejaria &amp; Culinária, na Vila Ramos, em Franco da Rocha (SP). Aberto de terça a domingo. Reserve sua mesa e veja como chegar.">
+<meta name="theme-color" content="#14100c">
+<meta property="og:title" content="Santo Gole Cervejaria &amp; Culinária">
+<meta property="og:description" content="Cervejaria e culinária em Franco da Rocha, SP. Reserve sua mesa.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero/santogole-hero-poster.jpg">
+<link rel="preload" as="image" href="assets/hero/santogole-hero-poster.jpg">
+<link rel="stylesheet" href="estilo.css?v=1">
+</head>
+<body>
+<a class="pular" href="#quem-somos">Pular para o conteúdo</a>
+
+<!-- ABERTURA: vídeo fixo, controlado pela rolagem -->
+<section id="abertura" class="abertura" aria-label="Abertura">
+  <div class="palco">
+    <video id="heroVideo" class="hero-video" muted playsinline webkit-playsinline preload="auto"
+           poster="assets/hero/santogole-hero-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/hero/santogole-hero.mp4" type="video/mp4">
+    </video>
+    <img class="hero-poster" id="heroPoster" src="assets/hero/santogole-hero-poster.jpg"
+         alt="Salão do Santo Gole com mesas e uma caneca de cerveja gelada em primeiro plano" hidden>
+    <div class="veu" aria-hidden="true"></div>
+
+    <div class="rolar" id="rolar" aria-hidden="true">
+      <span>Role</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+
+    <div class="final" id="final">
+      <h1>Santo Gole</h1>
+      <p class="sub">Cervejaria &amp; Culinária · Franco da Rocha, SP</p>
+      <div class="botoes">
+        <a class="btn btn-principal" href="#reservas" data-acao="reservar">Reservar mesa</a>
+        <a class="btn" href="#cardapio">Cardápio</a>
+        <a class="btn" href="" data-link="maps" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section id="quem-somos" class="sec">
+    <div class="miolo">
+      <p class="rotulo">Quem somos</p>
+      <h2>A casa</h2>
+      <p>O Santo Gole é uma cervejaria e casa de culinária na Praça Antônio Teixeira, na Vila Ramos, em Franco da Rocha. Funciona de terça a domingo.</p>
+      <p class="confirmar">A confirmar com o dono: a história da casa (origem, quem começou, o que a torna especial) e os horários exatos. Este texto é provisório e será substituído pelo relato real.</p>
+    </div>
+  </section>
+
+  <section id="cardapio" class="sec sec-alt">
+    <div class="miolo">
+      <p class="rotulo">Cardápio</p>
+      <h2>O que a casa serve</h2>
+      <div class="cartoes">
+        <article class="cartao">
+          <h3>Cervejaria</h3>
+          <p>Cervejas e bebidas da casa.</p>
+          <span class="tag">Itens a confirmar</span>
+        </article>
+        <article class="cartao">
+          <h3>Culinária</h3>
+          <p>Pratos e petiscos da cozinha.</p>
+          <span class="tag">Itens a confirmar</span>
+        </article>
+      </div>
+      <p class="confirmar">Conceito: itens e preços serão confirmados com a casa antes de publicar. Nenhum item ou valor foi inventado.</p>
+    </div>
+  </section>
+
+  <section id="reservas" class="sec">
+    <div class="miolo">
+      <p class="rotulo">Reservas</p>
+      <h2>Reserve sua mesa</h2>
+      <p>Fale com a casa para reservar. Funcionamento: <span data-txt="funcionamento"></span>.</p>
+      <div class="botoes botoes-esq">
+        <a class="btn btn-principal" id="btnReservaUrl" href="#" target="_blank" rel="noopener" data-link="reservas">Link de reservas</a>
+        <a class="btn" id="btnReservaWpp" href="#" target="_blank" rel="noopener" data-link="whatsapp-reserva">Reservar pelo WhatsApp</a>
+        <a class="btn" href="#" target="_blank" rel="noopener" data-link="instagram">Reservar pelo Instagram</a>
+      </div>
+      <p class="confirmar" id="avisoReservas" hidden></p>
+    </div>
+  </section>
+
+  <section id="trabalhe-conosco" class="sec sec-alt">
+    <div class="miolo">
+      <p class="rotulo">Trabalhe conosco</p>
+      <h2>Quer fazer parte?</h2>
+      <p>Envie seus dados e a casa entra em contato quando houver vaga.</p>
+      <form id="formCurriculo" class="form" novalidate>
+        <label>Nome<input name="nome" type="text" autocomplete="name" required></label>
+        <label>Telefone / WhatsApp<input name="tel" type="tel" autocomplete="tel" required></label>
+        <label>Área de interesse<input name="area" type="text" placeholder="Ex.: salão, cozinha"></label>
+        <label>Mensagem<textarea name="msg" rows="4"></textarea></label>
+        <button class="btn btn-principal" type="submit">Enviar</button>
+        <p class="confirmar" id="avisoForm" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <p class="rodape-nome">Santo Gole Cervejaria &amp; Culinária</p>
+    <p><span data-txt="endereco"></span></p>
+    <ul class="redes">
+      <li><a href="#" data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="#" data-link="facebook" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="#" data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="#" data-link="maps" target="_blank" rel="noopener">Como chegar</a></li>
+    </ul>
+    <p class="copy">© <span id="ano">2026</span> Santo Gole. Todos os direitos reservados. <a href="https://getbuypages.com" target="_blank" rel="noopener">Feito pela BuyPages</a>.</p>
+  </div>
+</footer>
+
+<script src="config.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

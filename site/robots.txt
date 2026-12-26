@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Site conceito: ajustar o domínio abaixo quando for publicado
+Sitemap: https://santogole.example/sitemap.xml
