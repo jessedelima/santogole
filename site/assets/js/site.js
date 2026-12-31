@@ -10,7 +10,7 @@
 
   // vídeo controlado pela rolagem (carregado como blob para permitir seek)
   var v=$("#vid"),palco=$("#palco"),ab=$("#abertura"),pronto=false,alvo=0;
-  fetch("assets/hero/santogole-hero.mp4?v=20261226").then(function(r){return r.blob()}).then(function(b){v.src=URL.createObjectURL(b)}).catch(function(){v.src="assets/hero/santogole-hero.mp4?v=20261226"});
+  fetch("assets/hero/santogole-hero.mp4?v=20261227").then(function(r){return r.blob()}).then(function(b){v.src=URL.createObjectURL(b)}).catch(function(){v.src="assets/hero/santogole-hero.mp4?v=20261227"});
   v.addEventListener("loadeddata",function(){pronto=true;palco.classList.add("vivo");var p=v.play();if(p&&p.then)p.then(function(){v.pause()},function(){})});
 
   var c1=$("#cena1"),c2=$("#cena2"),c3=$("#cena3"),desca=$("#desca"),tr=$("#trilho"),cont=$("#cont");

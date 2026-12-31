@@ -193,3 +193,38 @@ p.leve{color:var(--marfim2);max-width:480px}
 .info p a:hover{color:var(--champ2);border-color:var(--champ)}
 .info{margin-top:60px}
 .fim a{border-bottom:1px solid currentColor}.fim a:hover{color:var(--champ2)}
+
+/* ajustes de celular: nada pode passar da largura da tela (só responsivo) */
+html{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+.casa>*,.trab>*,.reserva>*,.campos>*,.info>*,.cardapios>*,.produtos>*{min-width:0}
+h2,.titulo,.rodape .grande,.tela blockquote,.manifesto blockquote{overflow-wrap:break-word}
+@media(max-width:600px){
+  .sec{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+  .rot{letter-spacing:.3em;gap:12px;flex-wrap:wrap}
+  .rot::before,.rot.centro::after{width:28px}
+  .numeros{gap:0;justify-content:space-between;margin-top:44px;padding-top:28px}
+  .numeros>div{flex:1 1 0;min-width:0;padding-right:8px}
+  .numeros b{font-size:clamp(24px,7.4vw,34px);white-space:nowrap}
+  .numeros span{letter-spacing:.18em;font-size:9px}
+  .sobre{letter-spacing:.4em}
+  .cena{padding:0 20px}
+  .cena-final .acoes{gap:12px}
+  .cena-final .acoes .btn{padding:18px 24px;letter-spacing:.26em}
+  .btn{letter-spacing:.26em;max-width:100%}
+  .campo input,.campo select,.campo textarea{min-width:0;width:100%;max-width:100%}
+  .campos{gap:30px 18px}
+  .reserva .form{padding-left:22px;padding-right:22px}
+  .rodape{padding-left:22px;padding-right:22px}
+  .sociais{gap:10px}
+  .sociais a{padding:14px 16px;letter-spacing:.22em}
+  .fim{justify-content:center;text-align:center;letter-spacing:.2em}
+  .produto{padding:40px 20px 34px}
+  .tela .txt{padding:0 22px}
+  .tela cite{letter-spacing:.3em}
+}
+@media(max-width:380px){
+  .cta{letter-spacing:.14em;padding:11px 12px}
+  .topo{padding-left:16px;padding-right:16px}
+  .numeros span{letter-spacing:.12em}
+}
